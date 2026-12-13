@@ -40,7 +40,7 @@ Gotgot_LawChe_Section/
 └── images/
     ├── profile.jpg
     ├── project1.jpg   (PreOrderAni)
-    ├── project2.jpg   (Student Hub - placeholder, replace with a real screenshot)
+    ├── project2.jpg   (Student Hub)
     └── project3.jpg   (ColorCountCV)
 ```
 
